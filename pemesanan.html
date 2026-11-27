@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Pemesanan SAHRA RESTO</title>
+</head>
+<body>
+
+    <header>
+        <h1>PEMESANAN SAHRA RESTO</h1>
+        <p>Silakan Pesan Makanan Favorit Anda</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Beranda</a> |
+        <a href="menu.html">Menu Makanan</a> |
+        <a href="pemesanan.html">Pemesanan</a>
+    </nav>
+
+    <hr>
+
+    <main>
+        <section>
+            <h2>Formulir Pemesanan</h2>
+
+            <form action="#" method="get">
+
+                <fieldset>
+                    <legend>Data Pelanggan</legend>
+
+                    <p>
+                        <label for="nama">Nama Lengkap:</label><br>
+                        <input type="text" id="nama"
+                        name="nama" required>
+                    </p>
+
+                    <p>
+                        <label for="telepon">Nomor Telepon:</label><br>
+                        <input type="tel" id="telepon"
+                        name="telepon" required>
+                    </p>
+
+                    <p>
+                        <label for="email">Email:</label><br>
+                        <input type="email" id="email"
+                        name="email" required>
+                    </p>
+
+                    <p>
+                        <label for="alamat">Alamat:</label><br>
+                        <textarea id="alamat" name="alamat"
+                        rows="4" cols="35" required></textarea>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Detail Pesanan</legend>
+
+                    <p>
+                        <label for="makanan">Pilih Makanan:</label><br>
+
+                        <select id="makanan" name="makanan" required>
+                            <option value="">Pilih Menu</option>
+                            <option>Nasi Goreng Spesial</option>
+                            <option>Ayam Geprek</option>
+                            <option>Mie Goreng</option>
+                            <option>Ayam Bakar</option>
+                            <option>Bakso</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="minuman">Pilih Minuman:</label><br>
+
+                        <select id="minuman" name="minuman">
+                            <option value="">Pilih Minuman</option>
+                            <option>Es Teh</option>
+                            <option>Jus Alpukat</option>
+                            <option>Jus Jeruk</option>
+                            <option>Es Cokelat</option>
+                            <option>Air Mineral</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="jumlah">Jumlah Pesanan:</label><br>
+                        <input type="number" id="jumlah"
+                        name="jumlah" min="1" required>
+                    </p>
+
+                    <p>Jenis Pesanan:</p>
+
+                    <input type="radio" id="tempat"
+                    name="jenis" value="Makan di tempat" required>
+                    <label for="tempat">Makan di Tempat</label><br>
+
+                    <input type="radio" id="bungkus"
+                    name="jenis" value="Dibungkus">
+                    <label for="bungkus">Dibungkus</label><br>
+
+                    <input type="radio" id="antar"
+                    name="jenis" value="Diantar">
+                    <label for="antar">Diantar</label>
+
+                    <p>
+                        <label for="tanggal">Tanggal Pemesanan:</label><br>
+                        <input type="date" id="tanggal"
+                        name="tanggal" required>
+                    </p>
+
+                    <p>
+                        <label for="waktu">Waktu Pemesanan:</label><br>
+                        <input type="time" id="waktu"
+                        name="waktu" required>
+                    </p>
+
+                    <p>
+                        <label for="catatan">Catatan Tambahan:</label><br>
+                        <textarea id="catatan" name="catatan"
+                        rows="4" cols="35"></textarea>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Persetujuan</legend>
+
+                    <input type="checkbox" id="setuju"
+                    name="persetujuan" required>
+
+                    <label for="setuju">
+                        Saya menyetujui pesanan ini.
+                    </label>
+                </fieldset>
+
+                <p>
+                    <button type="submit">Kirim Pesanan</button>
+                    <button type="reset">Hapus</button>
+                </p>
+
+            </form>
+        </section>
+
+        <section>
+            <h2>Kontak Kami</h2>
+
+            <address>
+                Sahra Resto<br>
+                Telepon: 08xxxxxxxxxx<br>
+                Email: sahraresto@email.com
+            </address>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 SAHRA RESTO</p>
+    </footer>
+
+</body>
+</html>
